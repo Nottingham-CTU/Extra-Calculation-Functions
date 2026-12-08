@@ -33,7 +33,11 @@ class Test_08_checkvalueoncurrentinstance_fn:
     self.driver.find_element(By.CSS_SELECTOR, "a[href*=\"Design/online_designer.php\"]").click()
     self.driver.execute_script("displayFormDisplayLogicPopup()")
     WebDriverWait(self.driver, 30).until(expected_conditions.presence_of_element_located((By.CSS_SELECTOR, "[onchange*=\"checkRepeatSelection\"]")))
-    self.driver.find_element(By.CSS_SELECTOR, "[onchange*=\"checkRepeatSelection\"]").find_element(By.XPATH, "(descendant::option)[. = 'Basic Demography Form']").click()
+    if self.driver.execute_script("return ($('.select2').length == 0)"):
+      self.driver.find_element(By.CSS_SELECTOR, "[onchange*=\"checkRepeatSelection\"]").find_element(By.XPATH, "(descendant::option)[. = 'Basic Demography Form']").click()
+    else:
+      self.driver.find_element(By.CSS_SELECTOR, ".select2").click()
+      self.driver.find_element(By.CSS_SELECTOR, "li[id^=\"select2-\"][id*=\"demographics\"]").click()
     self.driver.execute_script("$('#control-condition-1').val('checkvalueoncurrentinstance(\"demographics_complete\",0,false,0,false)')")
     self.driver.execute_script("$('#south').remove()")
     self.driver.find_element(By.XPATH, "//button[contains(.,\"Save\")]").click()

@@ -2143,12 +2143,42 @@
           "value": "30000"
         },
         {
+          "command": "if",
+          "target": "$('.select2').length == 0",
+          "value": "",
+          "id": "5457bee9-502b-41b9-9b92-be6622976fe0"
+        },
+        {
           "id": "dbd306df-d847-4e95-9703-74a750abe3cc",
           "comment": "",
           "command": "select",
           "target": "css=[onchange*=\"checkRepeatSelection\"]",
           "targets": [],
           "value": "label=Basic Demography Form"
+        },
+        {
+          "command": "else",
+          "target": "",
+          "value": "",
+          "id": "4fb5148c-7e9d-4651-9adc-033985f10d76"
+        },
+        {
+          "command": "click",
+          "target": "css=.select2",
+          "value": "",
+          "id": "d029639a-84a9-43c9-a576-396ac798c551"
+        },
+        {
+          "command": "click",
+          "target": "css=li[id^=\"select2-\"][id*=\"demographics\"]",
+          "value": "",
+          "id": "47d4ad04-7723-4183-b4b7-00108e7f6150"
+        },
+        {
+          "command": "end",
+          "target": "",
+          "value": "",
+          "id": "8cfaf8a6-8b8b-4079-8321-4bb9ed05355a"
         },
         {
           "id": "ecb9693b-e89b-4b0e-b9ae-6f2eb94c16db",
