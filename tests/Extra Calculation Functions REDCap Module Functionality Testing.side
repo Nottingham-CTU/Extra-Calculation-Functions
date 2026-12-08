@@ -2759,6 +2759,456 @@
           "value": "30000"
         }
       ]
+    },
+    {
+      "id": "d1ab43cf-5741-4499-81f1-54fa9caeef5c",
+      "name": "t09 - run calc for field on save",
+      "commands": [
+        {
+          "id": "f2f8eafd-f0de-4107-b1fa-5ab95d8eb917",
+          "command": "open",
+          "target": "/",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "linkText=My Projects",
+          "value": "",
+          "id": "0f4018e9-2551-4a05-9ad7-81feb4ae972f"
+        },
+        {
+          "comment": "",
+          "command": "runScript",
+          "target": "if($('#table-proj_table').text().indexOf('Extra Calculation Functions Test')>-1) document.body.setAttribute('data-hasproj',1)",
+          "targets": [],
+          "value": "",
+          "id": "6a5bcf5e-928b-45ec-9bae-fc06c61c8fce"
+        },
+        {
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "css=body[data-hasproj]",
+          "targets": [],
+          "value": "",
+          "id": "06895b23-4575-4a1f-ae67-08689b433af8"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Extra Calculation Functions Test",
+          "targets": [],
+          "value": "",
+          "id": "270a6938-148b-4193-977c-6a4b64c079c4"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"online_designer.php\"]",
+          "targets": [],
+          "value": "",
+          "id": "17c7a635-e816-4926-9358-4d2a7a9ae3a1"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Basic Demography Form",
+          "targets": [],
+          "value": "",
+          "id": "fd611acb-34c7-4861-a88f-052c65bd439a"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "id=btn-first_name-sh-f",
+          "targets": [],
+          "value": "",
+          "id": "e6baea4d-32ca-4f55-ab9e-ebe476dde614"
+        },
+        {
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "id=field_type",
+          "targets": [],
+          "value": "30000",
+          "id": "8ad30222-ea30-4626-ba86-be60cb0dff28"
+        },
+        {
+          "comment": "",
+          "command": "select",
+          "target": "id=field_type",
+          "targets": [],
+          "value": "value=text",
+          "id": "5fe6a5a0-c8aa-4fac-964e-2a871c414f6f"
+        },
+        {
+          "comment": "",
+          "command": "type",
+          "target": "id=field_name",
+          "targets": [],
+          "value": "test_for_save",
+          "id": "3f846471-ffa9-4c66-8967-430f5cc5cfee"
+        },
+        {
+          "comment": "",
+          "command": "runScript",
+          "target": "$('#field_annotation').val('@CALCTEXT(1)')",
+          "targets": [],
+          "value": "",
+          "id": "9c664289-df2a-4d49-a1a7-6a7a11e4afee"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=button[style*=\"bold\"]",
+          "targets": [],
+          "value": "",
+          "id": "9a6686fc-7b07-4c36-a476-4bc08fd880a6"
+        },
+        {
+          "comment": "",
+          "command": "waitForElementPresent",
+          "target": "id=test_for_save-tr",
+          "targets": [],
+          "value": "30000",
+          "id": "3180b7fc-bc16-4d92-b7bc-4e05c00fd0b2"
+        },
+        {
+          "comment": "",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": "",
+          "id": "383150a0-4c7e-45dd-81d6-71a5407a2322"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Record Status Dashboard",
+          "targets": [],
+          "value": "",
+          "id": "bdf4faf6-2c57-4a80-8846-84b0a1cfe60a"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"DataEntry/index.php\"]:not([href*=\"id=&\"])",
+          "targets": [],
+          "value": "",
+          "id": "cb882150-abe8-4d15-87ce-ab45a3abef2e"
+        },
+        {
+          "command": "click",
+          "target": "id=submit-btn-saverecord",
+          "value": "",
+          "id": "e5a95cda-1bb3-4373-87c3-a2b346982a06"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"online_designer.php\"]",
+          "targets": [],
+          "value": "",
+          "id": "cb1165b8-686e-499a-8cb7-adbd2d5bebd6"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Basic Demography Form",
+          "targets": [],
+          "value": "",
+          "id": "45d48c67-0f4f-4a40-b8f8-b076d905090b"
+        },
+        {
+          "command": "click",
+          "target": "css=#test_for_save-tr a[data-field-action=\"edit-field\"]",
+          "value": "",
+          "id": "1f69b0c7-4bc4-4ab3-b3c2-08a4c159fc9d"
+        },
+        {
+          "command": "pause",
+          "target": "500",
+          "value": "",
+          "id": "58eaf5d6-334e-4271-b7d8-9f8e30214429"
+        },
+        {
+          "command": "waitForElementVisible",
+          "target": "id=field_name",
+          "value": "30000",
+          "id": "ea0e03f8-1b3a-4e40-910c-b953d3c5839b"
+        },
+        {
+          "comment": "",
+          "command": "runScript",
+          "target": "$('#field_annotation').val('@CALCTEXT(2)')",
+          "targets": [],
+          "value": "",
+          "id": "8a589cb6-16fd-417d-bda0-00c7c974f41b"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=button[style*=\"bold\"]",
+          "targets": [],
+          "value": "",
+          "id": "0f2d7036-9423-4005-ab03-5fe3d28b9929"
+        },
+        {
+          "command": "pause",
+          "target": "500",
+          "value": "",
+          "id": "ffb3a349-d108-4276-96da-b0855e7e5d47"
+        },
+        {
+          "comment": "",
+          "command": "waitForElementPresent",
+          "target": "id=test_for_save-tr",
+          "targets": [],
+          "value": "30000",
+          "id": "6801a319-f952-4602-bd8e-47a966e8cb6a"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Record Status Dashboard",
+          "targets": [],
+          "value": "",
+          "id": "f37c8c4b-6d16-433a-9c39-b9329d8b9eb4"
+        },
+        {
+          "command": "click",
+          "target": "xpath=//button[contains(.,'Add new record')]",
+          "value": "",
+          "id": "acad289d-391a-4c1e-b277-c251f3acb96d"
+        },
+        {
+          "command": "storeText",
+          "target": "css=#record-home-link b",
+          "value": "newRecord",
+          "id": "735494fb-8b15-48cc-90ae-e03a91fd38de"
+        },
+        {
+          "command": "click",
+          "target": "id=submit-btn-saverecord",
+          "value": "",
+          "id": "4da89975-81f1-4ee0-bdbf-9068fe66c1a3"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Record Status Dashboard",
+          "targets": [],
+          "value": "",
+          "id": "787c6a07-9fbc-49b4-9512-0728645e49f5"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"DataEntry/index.php\"]:not([href*=\"id=&\"])",
+          "targets": [],
+          "value": "",
+          "id": "dcb16fb1-4658-4c20-9546-3ffd2bba7d99"
+        },
+        {
+          "command": "assertNotText",
+          "target": "css=#record-home-link b",
+          "value": "${newRecord}",
+          "id": "69345305-aece-4256-8036-ca813c37c655"
+        },
+        {
+          "command": "assertElementPresent",
+          "target": "css=[name=\"test_for_save\"][value=\"1\"]",
+          "value": "",
+          "id": "4c6fe4c5-8c73-4b53-bf99-91318a37d47a"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"ExternalModules/manager/project.php\"]",
+          "targets": [],
+          "value": "",
+          "id": "f7cd94b1-c873-4470-bacc-537c08594815"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=tr[data-module=\"extra_calculation_functions\"] .external-modules-configure-button",
+          "targets": [],
+          "value": "",
+          "id": "bd25939a-9c23-4059-bc28-8fc4b0573886"
+        },
+        {
+          "comment": "",
+          "command": "waitForElementPresent",
+          "target": "name=calc-values-on-save-enable",
+          "targets": [],
+          "value": "30000",
+          "id": "4cda3cf5-2117-4213-a3c6-8fab4aeb1265"
+        },
+        {
+          "comment": "",
+          "command": "check",
+          "target": "name=calc-values-on-save-enable",
+          "targets": [],
+          "value": "",
+          "id": "12aec033-0f2d-493c-a293-97a4f7146339"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=tr[field=\"calc-values-on-save-form\"] .select2",
+          "targets": [],
+          "value": "",
+          "id": "d7a0532a-2c6e-4ca1-92d5-eba22c37a256"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=li[id^=\"select2-calc-values-on-save-form\"]",
+          "targets": [],
+          "value": "",
+          "id": "3092664d-2a85-440f-a7e7-4e1e8a1b00eb"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=tr[field=\"calc-values-on-save-field\"] .select2",
+          "targets": [],
+          "value": "",
+          "id": "53b28498-c6d3-4fbf-9dce-cf671aecf39a"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=li[id^=\"select2-calc-values-on-save-field\"][id$=\"test_for_save\"]",
+          "targets": [],
+          "value": "",
+          "id": "cdcb215f-42ba-4283-83ba-a7a595b8633e"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=#external-modules-configure-modal .modal-footer .save",
+          "targets": [],
+          "value": "",
+          "id": "428f7868-a218-4682-a015-8ec574af7b8f"
+        },
+        {
+          "comment": "",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": "",
+          "id": "da5c0858-ee50-42d5-b074-eaca4cba5cfe"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Record Status Dashboard",
+          "targets": [],
+          "value": "",
+          "id": "ee018b88-27ab-48cd-8000-d702f707a1de"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"DataEntry/index.php\"][href*=\"id=${newRecord}\"]",
+          "targets": [],
+          "value": "",
+          "id": "51d5afa0-4558-4d70-9984-300cd556c3ec"
+        },
+        {
+          "command": "assertText",
+          "target": "css=#record-home-link b",
+          "value": "${newRecord}",
+          "id": "f54b9a20-c03b-46d8-a3ae-1de7b39fa88d"
+        },
+        {
+          "command": "click",
+          "target": "id=submit-btn-saverecord",
+          "value": "",
+          "id": "ac263a2d-0a71-427a-a816-e82d85cc8a40"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Record Status Dashboard",
+          "targets": [],
+          "value": "",
+          "id": "a118b1c2-a3a8-4f79-8144-b8f8f0814791"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"DataEntry/index.php\"]:not([href*=\"id=&\"])",
+          "targets": [],
+          "value": "",
+          "id": "39fa6743-aa62-4d49-bdec-010cce512afc"
+        },
+        {
+          "command": "assertNotText",
+          "target": "css=#record-home-link b",
+          "value": "${newRecord}",
+          "id": "36bb17ca-b72a-455a-9617-d7e5a70f7473"
+        },
+        {
+          "command": "assertElementPresent",
+          "target": "css=[name=\"test_for_save\"][value=\"2\"]",
+          "value": "",
+          "id": "55068c6c-7b98-41c9-80cb-f38e416be07a"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "linkText=Record Status Dashboard",
+          "targets": [],
+          "value": "",
+          "id": "4bc468a7-32bd-4a0a-a89e-28118d23d88b"
+        },
+        {
+          "comment": "",
+          "command": "click",
+          "target": "css=a[href*=\"DataEntry/record_home.php\"][href*=\"id=${newRecord}\"]",
+          "targets": [],
+          "value": "",
+          "id": "e61ff029-e1f2-43c5-88fb-b5882f2e7792"
+        },
+        {
+          "command": "assertText",
+          "target": "css=#record-home-link b",
+          "value": "${newRecord}",
+          "id": "6e04d794-50b9-4afa-9972-5f8d833e9d31"
+        },
+        {
+          "command": "click",
+          "target": "id=recordActionDropdownTrigger",
+          "value": "",
+          "id": "b949f44e-0121-414a-ba0a-f76c43208e11"
+        },
+        {
+          "command": "click",
+          "target": "css=a[onclick*=\"delete_record_dialog\"]",
+          "value": "",
+          "id": "157ab535-97b7-4ee6-8d07-ff76853cc4a2"
+        },
+        {
+          "command": "click",
+          "target": "xpath=//div[@aria-describedby='delete_record_dialog']//button[contains(.,'DELETE')]",
+          "value": "",
+          "id": "4a511d2d-e3f8-4de2-a103-dec76d91bbf0"
+        },
+        {
+          "command": "click",
+          "target": "xpath=//button[contains(.,'Close')]",
+          "value": "",
+          "id": "819b6272-fd86-4211-b2b8-bf40ac3257d6"
+        },
+        {
+          "command": "pause",
+          "target": "2000",
+          "value": "",
+          "id": "d0f5b5e3-4d0e-4a5e-b864-ce2b1bb17dc1"
+        }
+      ]
     }
   ],
   "suites": [],
